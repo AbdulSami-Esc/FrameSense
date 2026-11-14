@@ -4,3 +4,5 @@ transformers
 torch
 jupyter
 ipykernel
+opencv-python
+pytests

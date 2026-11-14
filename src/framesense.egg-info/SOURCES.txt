@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+src/framesense/__init__.py
+src/framesense.egg-info/PKG-INFO
+src/framesense.egg-info/SOURCES.txt
+src/framesense.egg-info/dependency_links.txt
+src/framesense.egg-info/top_level.txt

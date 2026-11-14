@@ -1,9 +1,10 @@
 .env
 .venv/
-data/images/*
-data/articles/*
+!data/images/.gitkeep
+!data/articles/.gitkeep
 !data/samples/
 logs/*.csv
 *.pt
 *.onnx
 .ipynb_checkpoints/
+
