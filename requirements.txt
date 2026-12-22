@@ -5,4 +5,4 @@ torch
 jupyter
 ipykernel
 opencv-python
-pytests
+pytest
